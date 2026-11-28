@@ -6,7 +6,7 @@ set -e
 #DEBHELPER#
 
 if [ "$1" = configure ] && command -v update-initramfs >/dev/null 2>&1; then
-	update-initramfs -u
+	update-initramfs -u -k all
 elif [ "$1" = configure ] && command -v dracut >/dev/null 2>&1; then
 	dracut --force --kver "$(uname -r)"
 fi
