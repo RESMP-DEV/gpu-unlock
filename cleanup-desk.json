@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "tool": "cleanup-desk",
+  "measured_at": "2026-12-12T03:48:03+00:00",
+  "source_revision": "d78171c84975d9d2e8650a2f3ee1a8fa3929f7d1",
+  "settings": {
+    "loc_threshold": 1000
+  },
+  "file_ceilings": {
+    "kernel/gpu_unlock/unlock_610.c": 1440
+  },
+  "ceilings": {
+    "pep.E501": 4,
+    "pep.E702": 1,
+    "pep.format": 5
+  }
+}
